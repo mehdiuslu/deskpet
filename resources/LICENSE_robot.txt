@@ -1,0 +1,2 @@
+robot.glb — Quaternius (https://quaternius.com)
+Lisans: CC0 1.0 (Public Domain). raylib örnek kaynaklarından alındı.

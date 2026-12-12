@@ -1,0 +1,12 @@
+# derleme çıktıları
+*.exe
+*.dll
+*.o
+*.obj
+
+# kullanıcıya özel / projeyle ilgisiz notlar
+GOREV_CUBUGU.md
+ayarlar.ini
+games.txt
+apps.txt
+spotify.dat
